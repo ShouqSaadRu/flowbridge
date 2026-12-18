@@ -73,4 +73,3 @@ The initial migration was successfully completed and validated.
 | PostgreSQL records | 8,699,953 |
 | Minimum ID | 634 |
 | Maximum ID | 14,419,413 |
-# flowbridge
